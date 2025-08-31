@@ -25,6 +25,10 @@ func init() {
 	}
 }
 
+func SetHTTPClient(c *http.Client) {
+	client = c
+}
+
 func WithTimeout(timeout time.Duration) {
 	client.Timeout = timeout
 }
